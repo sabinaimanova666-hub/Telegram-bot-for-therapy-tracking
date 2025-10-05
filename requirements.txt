@@ -1,0 +1,10 @@
+python-telegram-bot[job-queue]==20.7
+matplotlib==3.7.0
+pytz==2023.3
+numpy==2.2.2
+package-name==0.1
+pandas==2.2.3
+python-dateutil==2.9.0.post0
+pytz==2024.2
+six==1.17.0
+tzdata==2024.2
